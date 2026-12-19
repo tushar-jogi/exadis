@@ -1,8 +1,10 @@
 # Package `particle_apb`
 
 This package implements the outward anti-phase boundary (APB) force exerted by
-cuboidal precipitates on dislocation segments near their interfaces. The model
-was ported from Tushar Jogi's ParaDiS `ParticleForce.c`.
+cuboidal precipitates on dislocation segments near their interfaces. The force
+follows the fault-energy-based back-force model described by
+[Jogi and Bhattacharya (2021)](#reference). The implementation was ported
+from Tushar Jogi's ParaDiS `ParticleForce.c`.
 
 ## Build and run
 
@@ -245,3 +247,11 @@ surface normal and the original tanh profile within the transition distance
 on either side. Each endpoint receives half the integrated force. This applies
 to every segment character and retains the component perpendicular to the
 slip plane. Periodic directions use ExaDiS's minimum-image convention.
+
+## Reference
+
+If you use this particle force model in your research, please cite the original paper.
+
+Tushar Jogi and Saswata Bhattacharya (2021).
+[Interfacial dislocation network in precipitation strengthened alloys during creep: a discrete dislocation dynamics (DDD) study in three dimensions](https://doi.org/10.1088/1361-651X/abe0a8).
+*Modelling and Simulation in Materials Science and Engineering* **29**, 035010.
